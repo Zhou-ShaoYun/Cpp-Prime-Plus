@@ -1,0 +1,3 @@
+//strc_ref.cpp -- using structure references
+#include<iostream>
+#include<string
